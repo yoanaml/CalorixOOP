@@ -1,29 +1,16 @@
 #include "UserProfile.h"
 
-UserProfile::UserProfile()
+UserProfile::UserProfile():age(20),weight(60),height(170),gender(Gender::FEMALE), activityLevel(ActivityLevel::MODERATE)
 {
-    age = 18;
-    weight = 70;
-    height = 170;
-
-    gender = Gender::MALE;
-    activityLevel = ActivityLevel::MODERATE;
 }
-//da opravq konstruktora
 
 UserProfile::UserProfile(
     int age,
     double weight,
     double height,
     Gender gender,
-    ActivityLevel activityLevel)
+    ActivityLevel activityLevel): age(age),weight(weight),height(height),gender(gender),activityLevel(activityLevel)
 {
-    this->age = age;
-    this->weight = weight;
-    this->height = height;
-
-    this->gender = gender;
-    this->activityLevel = activityLevel;
 }
 
 

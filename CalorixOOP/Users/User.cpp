@@ -1,44 +1,31 @@
 #include "User.h"
 
-User::User()
-{
-    userId = 0;
-    username = "";
-    password = "";
-}
 
 User::User(
-    int userId,
     const std::string& username,
     const std::string& password,
-    const UserProfile& profile)
-{
-    this->userId = userId;
-    this->username = username;
-    this->password = password;
-    this->profile = profile;
-}
-
-User::~User()
+    const UserProfile& profile): userId(++nextId), username(username),password(password),profile(profile) 
 {
 }
 
-int User::getUserId() const
+int User::getId() const
 {
     return userId;
 }
 
-std::string User::getUsername() const
+const std::string& User::getUsername() const
 {
     return username;
 }
 
-std::string User::getPassword() const
-{
-    return password;
-}
 
-UserProfile User::getProfile() const
+UserProfile& User::getProfile()
 {
     return profile;
 }
+
+const UserProfile& User::getProfile() const
+{
+    return profile;
+}
+
