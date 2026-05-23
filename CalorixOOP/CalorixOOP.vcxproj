@@ -128,10 +128,25 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="CalorixOOP.cpp" />
+    <ClCompile Include="data\Data.cpp" />
+    <ClCompile Include="Exercise\Exercise.cpp" />
+    <ClCompile Include="Exercise\ExerciseEntry.cpp" />
+    <ClCompile Include="FitnessGoal.cpp" />
+    <ClCompile Include="Food\Food.cpp" />
+    <ClCompile Include="Food\FoodEntry.cpp" />
+    <ClCompile Include="Trainee.cpp" />
     <ClCompile Include="Users\UserProfile.cpp" />
     <ClCompile Include="Users\User.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="data\Data.h" />
+    <ClInclude Include="Enums.h" />
+    <ClInclude Include="Exercise\Exercise.h" />
+    <ClInclude Include="Exercise\ExerciseEntry.h" />
+    <ClInclude Include="FitnessGoal.h" />
+    <ClInclude Include="Food\Food.h" />
+    <ClInclude Include="Food\FoodEntry.h" />
+    <ClInclude Include="Trainee.h" />
     <ClInclude Include="Users\UserProfile.h" />
     <ClInclude Include="Users\User.h" />
     <ClInclude Include="Users\Enums.h" />

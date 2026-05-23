@@ -7,13 +7,14 @@ class User
 {
 protected:
     int userId;
-    static int nextId; //da si inizializiram static
+    
     std::string username;
     std::string password;
-
+    static int nextId;
     UserProfile profile;
 
 public:
+   
 
     User(
         const std::string& username,

@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CalorixOOP/CalorixOOP.vcxproj" />
+  <Project Path="CalorixOOP/CalorixOOP.vcxproj" Id="30ba7bf7-f745-4110-8e05-0b95fa0dd7b0" />
 </Solution>

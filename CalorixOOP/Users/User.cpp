@@ -1,5 +1,5 @@
 #include "User.h"
-
+int User::nextId = 1;
 
 User::User(
     const std::string& username,
